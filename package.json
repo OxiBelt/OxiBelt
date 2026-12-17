@@ -40,7 +40,7 @@
     "@types/semver": "7.8.0",
     "oxlint": "1.89.0",
     "oxlint-tsgolint": "7.0.2004",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   },
   "dependencies": {
